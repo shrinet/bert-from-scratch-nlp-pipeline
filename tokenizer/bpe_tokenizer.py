@@ -1,3 +1,7 @@
+import re
+import collections
+from tqdm import tqdm
+
 def get_word_freqs(text):
     """
     Splits the text into words and counts their frequency.
