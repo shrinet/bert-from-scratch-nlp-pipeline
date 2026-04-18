@@ -28,6 +28,22 @@ Naive:
 BPE:
 ['Trans','form','ers','are','amazing']
 
+## 🚀 Example: Inference Demo
+
+Below is a sample run of the BERT pipeline:
+
+<p align="center">
+  <img src="assets/bert_inference_output.png" alt="BERT Inference Demo" width="700"/>
+</p>
+
+This demonstrates:
+- Tokenization
+- Embedding
+- Transformer forward pass
+- Next Sentence Prediction (NSP)
+
+> Note: The model is not fully trained — this demo showcases the complete pipeline.
+
 ## 🚀 Next
 
 Part 2: Full BERT model and pre-training
